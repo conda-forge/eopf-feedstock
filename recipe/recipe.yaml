@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "3.1.0rc3"
+  version: "3.1.0"
   python_min: "3.13"
 
 package:
@@ -11,8 +11,8 @@ package:
 
 source:
   url: https://pypi.org/packages/source/e/eopf/eopf-${{ version }}.tar.gz
-  sha256: ab3e34471a6b16b27d96e1170c49603d0df0c544686fafc8acd0e528657a3c42
- 
+  sha256: 7ffffff83a26cef98da7a3ed1546863c60e9b16a7aa84df87f29fcbdb3fc2a5d
+
 build:
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
@@ -82,7 +82,7 @@ tests:
     script:
       - if: unix
         then:
-        - eopf --help
+          - eopf --help
 
 about:
   homepage: https://gitlab.eopf.copernicus.eu/cpm/eopf-cpm
